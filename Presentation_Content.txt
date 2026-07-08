@@ -1,0 +1,25 @@
+Slide 1 - Title
+
+Slide 2 - Agenda
+
+Slide 3 - What is Phishing?
+
+Slide 4 - Types of Phishing
+
+Slide 5 - How Phishing Works
+
+Slide 5 - Phishing Emails
+
+Slide 6 - Fake Websites
+
+Slide 7 - Social Engineering
+
+Slide 8 - How to Identify Phishing
+
+Slide 9 - Best Practices
+
+Slide 10 - Real World Examples
+
+Slide 11 - Interactive Quiz
+
+Slide 12 - Thank You
